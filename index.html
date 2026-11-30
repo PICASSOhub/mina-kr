@@ -533,6 +533,7 @@
       </div>
       <div id="footerTts">※講師画像および収録音声100本はAI生成・AI音声合成（TTS）を使用しています。</div>
       <div id="footerPr">※本ページにはアフィリエイト広告（PR）が含まれます。リンク未設定時は非表示です。</div>
+      <div id="footerAmazon">Amazonのアソシエイトとして、「ミナの1分韓国語」は適格販売により収入を得ています。</div>
     </footer>
   </div>
 
@@ -768,6 +769,16 @@
             cta.textContent = `${it.cta}（ASP承認後にリンク設定）`;
           }
           card.appendChild(cta);
+          if (hasUrl && it.impUrl && it.impUrl.trim()) {
+            const imp = document.createElement("img");
+            imp.src = it.impUrl;
+            imp.width = 1;
+            imp.height = 1;
+            imp.alt = "";
+            imp.loading = "lazy";
+            imp.style.cssText = "border:none;display:block;width:1px;height:1px;opacity:0;pointer-events:none;";
+            card.appendChild(imp);
+          }
           grid.appendChild(card);
         });
         sec.appendChild(grid);
