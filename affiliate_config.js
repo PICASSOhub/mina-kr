@@ -28,9 +28,27 @@ window.KR_TUTOR_CONFIG = {
           tag: "PR｜無料体験",
           name: "K Village 韓国語（教室・オンライン）",
           desc: "1レッスン550円〜学べる定番スクール。無料体験レッスンで平音・濃音・激音などの発音をチェックしてもらえます。",
-          cta: "無料体験レッスンへ",
-          url: "https://af.moshimo.com/af/c/click?a_id=5934761&p_id=2952&pc_id=6795&pl_id=37765",
-          impUrl: "https://i.moshimo.com/af/i/impression?a_id=5934761&p_id=2952&pc_id=6795&pl_id=37765"
+          cta: "無料体験レッスンを予約する",
+          url: "https://px.a8.net/svt/ejp?a8mat=4BGXIM+D0K5V6+4GDM+61C2Q",
+          impUrl: "https://www19.a8.net/0.gif?a8mat=4BGXIM+D0K5V6+4GDM+61C2Q"
+        },
+        {
+          id: "korean_college",
+          tag: "PR｜無料カウンセリング",
+          name: "韓国語オンライン教室【コリアンカレッジ】",
+          desc: "アウトプットと添削を重視したオンライン専門の韓国語コーチング。入会前に無料カウンセリングで学習計画を相談できます。",
+          cta: "無料カウンセリングを見る",
+          url: "https://px.a8.net/svt/ejp?a8mat=4BGXIM+CZYQ9E+51XQ+5Z6WY",
+          impUrl: "https://www17.a8.net/0.gif?a8mat=4BGXIM+CZYQ9E+51XQ+5Z6WY"
+        },
+        {
+          id: "dekiru_kr",
+          tag: "PR｜動画＋オンライン",
+          name: "できる韓国語オンライン（動画講座・レッスン）",
+          desc: "スキマ時間の動画講座とオンラインレッスンを組み合わせて学べます。自分のペースで基礎から復習したい方向け。",
+          cta: "講座の詳細を見てみる",
+          url: "https://px.a8.net/svt/ejp?a8mat=4BGXIM+CZDANM+573K+5Z6WY",
+          impUrl: "https://www16.a8.net/0.gif?a8mat=4BGXIM+CZDANM+573K+5Z6WY"
         },
         {
           id: "textbook_rakuten",
