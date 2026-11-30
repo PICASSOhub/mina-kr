@@ -58,13 +58,31 @@ window.KR_TUTOR_CONFIG = {
       title: "渡韓前にまとめて済ませる旅の必須アイテム",
       items: [
         {
-          id: "esim_rakuten",
-          tag: "PR｜渡韓必需品",
-          name: "韓国データ無制限 eSIM（楽天市場）",
-          desc: "空港での受取・返却不要。出発前にQRコードを読み込むだけで到着直後からマップや音声帳が使えます。",
-          cta: "楽天市場でeSIMを見る",
-          url: "https://af.moshimo.com/af/c/click?a_id=5934736&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259F%2593%25E5%259B%25BD%2BeSIM%2F",
-          impUrl: "https://i.moshimo.com/af/i/impression?a_id=5934736&p_id=54&pc_id=54&pl_id=616"
+          id: "esim_tora",
+          tag: "PR｜渡韓eSIM",
+          name: "海外向けeSIM【TORA eSIM】",
+          desc: "WEB注文後すぐにQRコードで設定でき、空港での受取・返却不要。到着直後からマップや音声帳が使えます。",
+          cta: "TORA eSIMを見る",
+          url: "https://px.a8.net/svt/ejp?a8mat=4BGXIM+555TWY+5NG6+5YJRM",
+          impUrl: "https://www18.a8.net/0.gif?a8mat=4BGXIM+555TWY+5NG6+5YJRM"
+        },
+        {
+          id: "esim_trifa",
+          tag: "PR｜アプリeSIM",
+          name: "海外旅行eSIMアプリ【トリファ（trifa）】",
+          desc: "日本語アプリ上でデータ残量の確認や追加チャージがしやすいeSIMサービス（アプリ内からの注文に対応）。",
+          cta: "トリファを見てみる",
+          url: "https://px.a8.net/svt/ejp?a8mat=4BGXIM+55R9IQ+5UDW+5YRHE",
+          impUrl: "https://www11.a8.net/0.gif?a8mat=4BGXIM+55R9IQ+5UDW+5YRHE"
+        },
+        {
+          id: "arex_kkday",
+          tag: "PR｜移動・現地予約",
+          name: "仁川空港鉄道 AREX・現地チケット【KKday】",
+          desc: "仁川空港からソウル駅へのAREXや韓国現地の定番観光・体験チケットを事前に日本語で予約できます。",
+          cta: "KKdayで現地プランを探す",
+          url: "https://px.a8.net/svt/ejp?a8mat=4BGXIM+56CP4I+52F8+60H7M",
+          impUrl: "https://www16.a8.net/0.gif?a8mat=4BGXIM+56CP4I+52F8+60H7M"
         },
         {
           id: "plug_rakuten",
@@ -74,15 +92,6 @@ window.KR_TUTOR_CONFIG = {
           cta: "楽天市場で確認する",
           url: "https://af.moshimo.com/af/c/click?a_id=5934736&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259F%2593%25E5%259B%25BD%2BSE%2B%25E5%25A4%2589%25E6%258F%259B%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25B0%2F",
           impUrl: "https://i.moshimo.com/af/i/impression?a_id=5934736&p_id=54&pc_id=54&pl_id=616"
-        },
-        {
-          id: "arex_klook",
-          tag: "PR｜移動・予約",
-          name: "仁川空港鉄道 AREX・現地チケット",
-          desc: "仁川空港からソウル駅へ最速移動。事前予約で当日カウンターに並ばずスムーズに乗車できます。",
-          cta: "予約ページを見る",
-          url: "",
-          impUrl: ""
         }
       ]
     }
