@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://picassohub.github.io/mina-kr/sitemap.xml

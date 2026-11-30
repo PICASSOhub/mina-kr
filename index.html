@@ -381,7 +381,27 @@
     .sub-box h3 { margin: 6px 0; font-size: 14px; color: #78350F; }
     .sub-box p { margin: 0 0 8px; font-size: 12px; color: #92400E; line-height: 1.45; }
 
-    /* Footer */
+    /* Footer & Site Navigation */
+    .site-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+      justify-content: center;
+    }
+    .site-nav a {
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #1E3A8A;
+      background: #FFFFFF;
+      border: 1.5px solid #BFDBFE;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+    .site-nav a:hover {
+      background: #DBEAFE;
+    }
     .footer {
       margin-top: 24px;
       padding: 14px;
@@ -389,6 +409,18 @@
       color: #64748B;
       line-height: 1.6;
       text-align: center;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+    .footer-links a {
+      color: #1D4ED8;
+      text-decoration: none;
+      font-weight: 700;
     }
 
     /* Fullscreen Show Modal */
@@ -467,6 +499,13 @@
       </div>
     </header>
 
+    <nav class="site-nav" aria-label="サイトメニュー">
+      <a href="index.html">音声帳トップ</a>
+      <a href="guides/index.html">解説ガイド10選</a>
+      <a href="about.html">運営者情報・お問合せ</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+    </nav>
+
     <section class="controls" aria-label="検索と絞り込み">
       <div class="search-row">
         <input id="searchInput" class="search-input" type="search" placeholder="検索（例：アメリカーノ / お会計 / 커피）">
@@ -486,6 +525,12 @@
     </main>
 
     <footer class="footer">
+      <div class="footer-links">
+        <a href="index.html">音声帳トップ</a>
+        <a href="guides/index.html">解説ガイド10選</a>
+        <a href="about.html">運営者情報・お問合せ</a>
+        <a href="privacy.html">プライバシーポリシー</a>
+      </div>
       <div id="footerTts">※講師画像および収録音声100本はAI生成・AI音声合成（TTS）を使用しています。</div>
       <div id="footerPr">※本ページにはアフィリエイト広告（PR）が含まれます。リンク未設定時は非表示です。</div>
     </footer>
