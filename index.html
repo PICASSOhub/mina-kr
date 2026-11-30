@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ミナの1分韓国語｜無料100フレーズ音声帳</title>
+  <meta name="description" content="スマホ1タップ再生・登録不要。韓国旅行・カフェ・買い物ですぐ使える初級100フレーズ音声帳（AI講師・AI音声合成収録）。">
+  <meta property="og:title" content="ミナの1分韓国語｜無料100フレーズ音声帳">
+  <meta property="og:description" content="スマホ1タップ再生・登録不要。韓国旅行・カフェ・買い物ですぐ使える初級100フレーズ音声帳。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://picassohub.github.io/mina-kr/">
+  <meta property="og:image" content="https://picassohub.github.io/mina-kr/assets/ogp.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ミナの1分韓国語｜無料100フレーズ音声帳">
+  <meta name="twitter:description" content="スマホ1タップ再生・登録不要。韓国旅行・カフェ・買い物ですぐ使える初級100フレーズ音声帳。">
+  <meta name="twitter:image" content="https://picassohub.github.io/mina-kr/assets/ogp.png">
+  <style>
+    :root {
+      --bg: #EFF6FF;
+      --card: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #475569;
+      --line: #CBD5E1;
+      --accent: #2563EB;
+      --accent-dark: #1D4ED8;
+      --accent-soft: #DBEAFE;
+      --good: #059669;
+      --amber: #D97706;
+      --amber-bg: #FFFBEB;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Apple SD Gothic Neo", -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 16px 14px 64px;
+    }
+    /* Hero header */
+    .hero {
+      background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%);
+      color: #FFFFFF;
+      border-radius: 22px;
+      padding: 18px;
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      box-shadow: 0 10px 26px rgba(30, 58, 138, 0.16);
+    }
+    .avatar {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 15%;
+      border: 3px solid #93C5FD;
+      flex-shrink: 0;
+      background: #DBEAFE;
+    }
+    .hero-body { min-width: 0; flex: 1; }
+    .hero-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: 19px;
+      line-height: 1.3;
+      word-break: break-word;
+    }
+    .hero p {
+      margin: 0;
+      font-size: 13px;
+      color: #DBEAFE;
+      line-height: 1.45;
+    }
+
+    /* Controls panel */
+    .controls {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(239, 246, 255, 0.96);
+      backdrop-filter: blur(8px);
+      padding: 12px 0 10px;
+      margin-top: 6px;
+    }
+    .search-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .search-input {
+      flex: 1;
+      min-width: 0;
+      height: 44px;
+      border: 2px solid #BFDBFE;
+      border-radius: 12px;
+      padding: 0 14px;
+      font-size: 15px;
+      background: #FFFFFF;
+      color: var(--ink);
+    }
+    .search-input:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    .speed-btn, .fav-filter-btn {
+      height: 44px;
+      border: 2px solid #BFDBFE;
+      background: #FFFFFF;
+      color: var(--ink);
+      border-radius: 12px;
+      padding: 0 12px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .speed-btn.active, .fav-filter-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+    .cats {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+    }
+    .cats::-webkit-scrollbar { display: none; }
+    .cat-chip {
+      border: 1px solid #BFDBFE;
+      background: #FFFFFF;
+      color: #1E3A8A;
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .cat-chip.active {
+      background: #1E3A8A;
+      border-color: #1E3A8A;
+      color: #FFFFFF;
+    }
+    .status-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin: 4px 2px 10px;
+    }
+
+    /* Phrase Cards */
+    .phrase-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 680px) {
+      .phrase-list {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .p-card {
+      background: var(--card);
+      border: 2px solid #DBEAFE;
+      border-radius: var(--radius);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .p-card.playing {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18);
+    }
+    .p-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .p-cat {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent-dark);
+      background: var(--accent-soft);
+      padding: 4px 9px;
+      border-radius: 999px;
+    }
+    .p-num {
+      font-size: 12px;
+      color: #64748B;
+      font-weight: 700;
+    }
+    .p-ko {
+      font-family: "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--ink);
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    .p-pron {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent-dark);
+    }
+    .p-mean {
+      font-size: 15px;
+      font-weight: 700;
+      color: #1E293B;
+    }
+    .p-note {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .p-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 2px;
+    }
+    .btn-play {
+      flex: 1;
+      height: 42px;
+      border: none;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .p-card.playing .btn-play {
+      background: var(--good);
+    }
+    .btn-show, .btn-fav {
+      height: 42px;
+      border: 1.5px solid #CBD5E1;
+      border-radius: 10px;
+      background: #F8FAFC;
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 0 11px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn-fav.active {
+      background: #FEF3C7;
+      border-color: #F59E0B;
+      color: #B45309;
+    }
+
+    /* Affiliate Hub */
+    .aff-hub {
+      margin-top: 28px;
+      background: #FFFFFF;
+      border: 2px solid #BFDBFE;
+      border-radius: 20px;
+      padding: 18px 16px;
+    }
+    .aff-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .pr-tag {
+      font-size: 11px;
+      font-weight: 800;
+      background: #0F172A;
+      color: #FFFFFF;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+    .aff-head h2 {
+      margin: 0;
+      font-size: 17px;
+      color: var(--ink);
+    }
+    .aff-track {
+      margin-top: 16px;
+    }
+    .aff-track-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--accent-dark);
+      margin: 0 0 10px;
+    }
+    .aff-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 680px) {
+      .aff-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .aff-card {
+      border: 1.5px solid #E2E8F0;
+      border-radius: 14px;
+      padding: 13px;
+      background: #F8FAFC;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .aff-card-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: #92400E;
+      background: #FEF3C7;
+      padding: 3px 8px;
+      border-radius: 999px;
+      align-self: flex-start;
+    }
+    .aff-card h3 {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .aff-card p {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .aff-cta {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background: #0F172A;
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 10px 12px;
+      border-radius: 10px;
+      margin-top: 4px;
+    }
+    .aff-cta.preview {
+      background: #E2E8F0;
+      color: #475569;
+      pointer-events: none;
+    }
+    .sub-box {
+      margin-top: 16px;
+      background: var(--amber-bg);
+      border: 1.5px solid #FCD34D;
+      border-radius: 14px;
+      padding: 14px;
+    }
+    .sub-box h3 { margin: 6px 0; font-size: 14px; color: #78350F; }
+    .sub-box p { margin: 0 0 8px; font-size: 12px; color: #92400E; line-height: 1.45; }
+
+    /* Footer */
+    .footer {
+      margin-top: 24px;
+      padding: 14px;
+      font-size: 12px;
+      color: #64748B;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    /* Fullscreen Show Modal */
+    .modal-bg {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.88);
+      padding: 20px;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-bg.open { display: flex; }
+    .modal-box {
+      width: 100%;
+      max-width: 560px;
+      background: #FFFFFF;
+      border-radius: 24px;
+      padding: 26px 20px;
+      text-align: center;
+    }
+    .modal-ko {
+      font-family: "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      font-size: 38px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.3;
+      margin-bottom: 14px;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    .modal-pron {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--accent-dark);
+      margin-bottom: 6px;
+    }
+    .modal-mean {
+      font-size: 16px;
+      color: #334155;
+      margin-bottom: 20px;
+    }
+    .modal-btns {
+      display: flex;
+      gap: 10px;
+    }
+    .modal-btns button {
+      flex: 1;
+      height: 46px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .modal-play { background: var(--accent); color: #FFFFFF; border: none; }
+    .modal-close { background: #E2E8F0; color: var(--ink); border: none; }
+    .empty-msg {
+      background: #FFFFFF;
+      border-radius: 16px;
+      padding: 28px 16px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <img class="avatar" src="assets/instructor_avatar.png" alt="AI韓国語講師アバター">
+      <div class="hero-body">
+        <span class="hero-badge">AI講師・AI音声合成(TTS)収録｜登録不要・無料</span>
+        <h1 id="brandTitle">ミナの1分韓国語｜無料100フレーズ音声帳</h1>
+        <p>スマホで押すだけで音声が鳴ります。旅行・カフェ・買い物ですぐ使える初級100フレーズ。</p>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="検索と絞り込み">
+      <div class="search-row">
+        <input id="searchInput" class="search-input" type="search" placeholder="検索（例：アメリカーノ / お会計 / 커피）">
+        <button id="speedBtn" class="speed-btn" type="button">1.0x 標準</button>
+        <button id="favFilterBtn" class="fav-filter-btn" type="button">★ 0</button>
+      </div>
+      <div id="catBar" class="cats"></div>
+      <div class="status-bar">
+        <span id="countText">表示中: 100フレーズ</span>
+        <span>「見せる」で画面に大文字表示できます</span>
+      </div>
+    </section>
+
+    <main>
+      <div id="phraseList" class="phrase-list"></div>
+      <section id="affHub" class="aff-hub" style="display:none;" aria-label="おすすめ学習・渡韓サービス"></section>
+    </main>
+
+    <footer class="footer">
+      <div id="footerTts">※講師画像および収録音声100本はAI生成・AI音声合成（TTS）を使用しています。</div>
+      <div id="footerPr">※本ページにはアフィリエイト広告（PR）が含まれます。リンク未設定時は非表示です。</div>
+    </footer>
+  </div>
+
+  <div id="showModal" class="modal-bg" role="dialog" aria-modal="true" aria-labelledby="modalKo">
+    <div class="modal-box">
+      <div id="modalKo" class="modal-ko"></div>
+      <div id="modalPron" class="modal-pron"></div>
+      <div id="modalMean" class="modal-mean"></div>
+      <div class="modal-btns">
+        <button id="modalPlayBtn" class="modal-play" type="button">▶ 音声を鳴らす</button>
+        <button id="modalCloseBtn" class="modal-close" type="button">閉じる</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="affiliate_config.js"></script>
+  <script>
+    const PHRASES = [{"id": 1, "file": "kr_001.mp3", "catLabel": "挨拶・基本", "ko": "안녕하세요.", "pron": "アンニョンハセヨ", "mean": "こんにちは（丁寧）", "note": "初対面・店員さんへの基本挨拶"}, {"id": 2, "file": "kr_002.mp3", "catLabel": "挨拶・基本", "ko": "감사합니다.", "pron": "カムサハムニダ", "mean": "ありがとうございます", "note": "一番丁寧でどこでも使える感謝"}, {"id": 3, "file": "kr_003.mp3", "catLabel": "挨拶・基本", "ko": "고마워요.", "pron": "コマウォヨ", "mean": "ありがとうございます（柔らかめ）", "note": "少し親しい相手への丁寧な感謝"}, {"id": 4, "file": "kr_004.mp3", "catLabel": "挨拶・基本", "ko": "죄송합니다.", "pron": "チェソンハムニダ", "mean": "すみません・申し訳ありません", "note": "謝罪や呼びかけに使える基本表現"}, {"id": 5, "file": "kr_005.mp3", "catLabel": "挨拶・基本", "ko": "잠시만요.", "pron": "チャムシマンニョ", "mean": "ちょっと待ってください／すみません", "note": "人混みを通る時や店員を呼ぶ時"}, {"id": 6, "file": "kr_006.mp3", "catLabel": "発音聞き分け", "ko": "바보", "pron": "パボ", "mean": "ばか・おバカさん（平音）", "note": "息を強く出さず軽く発音"}, {"id": 7, "file": "kr_007.mp3", "catLabel": "発音聞き分け", "ko": "빨리", "pron": "ッパルリ", "mean": "早く！（濃音）", "note": "喉を少し詰めて強く弾く発音"}, {"id": 8, "file": "kr_008.mp3", "catLabel": "発音聞き分け", "ko": "커피", "pron": "コピ", "mean": "コーヒー（激音）", "note": "強い息と一緒に出す「ピ」"}, {"id": 9, "file": "kr_009.mp3", "catLabel": "カフェ注文", "ko": "아이스 아메리카노 한 잔 주세요.", "pron": "アイス アメリカーノ ハン ジャン ジュセヨ", "mean": "アイスアメリカーノ1杯ください", "note": "韓国カフェ注文の定番"}, {"id": 10, "file": "kr_010.mp3", "catLabel": "カフェ注文", "ko": "여기서 먹고 갈게요.", "pron": "ヨギソ モッコ カルケヨ", "mean": "ここで食べていきます", "note": "イートイン希望（飲み物だけなら 마시고 갈게요 も使用）"}, {"id": 11, "file": "kr_011.mp3", "catLabel": "カフェ注文", "ko": "포장해 주세요.", "pron": "ポジャンヘ ジュセヨ", "mean": "テイクアウトにしてください", "note": "持ち帰り希望（カフェでは 테이크아웃 할게요 も定番）"}, {"id": 12, "file": "kr_012.mp3", "catLabel": "食堂・会計", "ko": "이거 주세요.", "pron": "イゴ ジュセヨ", "mean": "これください", "note": "指差し注文で即使える万能表現"}, {"id": 13, "file": "kr_013.mp3", "catLabel": "食堂・会計", "ko": "메뉴판 좀 주세요.", "pron": "メニュパン チョム ジュセヨ", "mean": "メニュー表をください", "note": "席に着いた直後の一言"}, {"id": 14, "file": "kr_014.mp3", "catLabel": "食堂・会計", "ko": "물 좀 더 주세요.", "pron": "ムル チョム ト ジュセヨ", "mean": "お水をもう少しください", "note": "食堂でのお願い表現"}, {"id": 15, "file": "kr_015.mp3", "catLabel": "食堂・会計", "ko": "맛있어요!", "pron": "マシッソヨ", "mean": "おいしいです！", "note": "店員さんへの定番の褒め言葉"}, {"id": 16, "file": "kr_016.mp3", "catLabel": "食堂・会計", "ko": "계산해 주세요.", "pron": "ケサネ ジュセヨ", "mean": "お会計お願いします", "note": "食後のレジ・テーブル会計で使う"}, {"id": 17, "file": "kr_017.mp3", "catLabel": "食堂・会計", "ko": "영수증 주세요.", "pron": "ヨンスジュン ジュセヨ", "mean": "レシートください", "note": "精算時の確認に必須"}, {"id": 18, "file": "kr_018.mp3", "catLabel": "買い物・コスメ", "ko": "얼마예요?", "pron": "オルマエヨ？", "mean": "いくらですか？", "note": "買い物・市場での価格確認"}, {"id": 19, "file": "kr_019.mp3", "catLabel": "買い物・コスメ", "ko": "구경만 할게요.", "pron": "クギョンマン ハルケヨ", "mean": "見ているだけです", "note": "ショップ店員への柔らかい断り方"}, {"id": 20, "file": "kr_020.mp3", "catLabel": "買い物・コスメ", "ko": "카드 돼요?", "pron": "カドゥ ドェヨ？", "mean": "カードは使えますか？", "note": "屋台・小さなお店での支払い確認"}, {"id": 21, "file": "kr_021.mp3", "catLabel": "困った時・聞き返し", "ko": "화장실이 어디예요?", "pron": "ファジャンシリ オディエヨ？", "mean": "トイレはどこですか？", "note": "外出先での必須質問"}, {"id": 22, "file": "kr_022.mp3", "catLabel": "買い物・コスメ", "ko": "이거 입어 봐도 돼요?", "pron": "イゴ イボ ブァド ドェヨ？", "mean": "これ試着してもいいですか？", "note": "服屋さんでの試着確認"}, {"id": 23, "file": "kr_023.mp3", "catLabel": "買い物・コスメ", "ko": "새 거 있어요?", "pron": "セ ゴ イッソヨ？", "mean": "新しい在庫はありますか？", "note": "展示品ではなく新品が欲しい時"}, {"id": 24, "file": "kr_024.mp3", "catLabel": "困った時・聞き返し", "ko": "한국어 잘 못해요.", "pron": "ハングゴ チャル モテヨ", "mean": "韓国語が上手ではありません", "note": "ゆっくり話してほしい時の前置き"}, {"id": 25, "file": "kr_025.mp3", "catLabel": "困った時・聞き返し", "ko": "천천히 말해 주세요.", "pron": "チョンチョニ マレ ジュセヨ", "mean": "ゆっくり話してください", "note": "聞き取れない時の丁寧なお願い"}, {"id": 26, "file": "kr_026.mp3", "catLabel": "困った時・聞き返し", "ko": "다시 한 번 말해 주세요.", "pron": "タシ ハン ボン マレ ジュセヨ", "mean": "もう一度言ってください", "note": "聞き返しに便利なフレーズ"}, {"id": 27, "file": "kr_027.mp3", "catLabel": "推し活・ほめ言葉", "ko": "사진 좀 찍어 주실 수 있어요?", "pron": "サジン チョム チゴ ジュシル ッス イッソヨ？", "mean": "写真を撮っていただけますか？", "note": "観光地・推し活スポットでの撮影依頼"}, {"id": 28, "file": "kr_028.mp3", "catLabel": "移動・交通", "ko": "여기에서 내려 주세요.", "pron": "ヨギエソ ネリョ ジュセヨ", "mean": "ここで降ろしてください", "note": "タクシー降車時の定番表現"}, {"id": 29, "file": "kr_029.mp3", "catLabel": "日常リアクション", "ko": "괜찮아요.", "pron": "ケンチャナヨ", "mean": "大丈夫です・結構です", "note": "承諾にも柔らかい断りにも使える"}, {"id": 30, "file": "kr_030.mp3", "catLabel": "挨拶・基本", "ko": "안녕히 계세요.", "pron": "アンニョンヒ ケセヨ", "mean": "さようなら（残る人へ）", "note": "お店を出る時に店員さんへ言う挨拶"}, {"id": 31, "file": "kr_031.mp3", "catLabel": "挨拶・基本", "ko": "안녕히 가세요.", "pron": "アンニョンヒ カセヨ", "mean": "さようなら（帰る人へ）", "note": "見送る側が去っていく相手へ使う挨拶"}, {"id": 32, "file": "kr_032.mp3", "catLabel": "挨拶・基本", "ko": "반갑습니다.", "pron": "パンガプスムニダ", "mean": "お会いできて嬉しいです", "note": "初対面の自己紹介で添える丁寧表現"}, {"id": 33, "file": "kr_033.mp3", "catLabel": "挨拶・基本", "ko": "네, 맞아요.", "pron": "ネ、マジャヨ", "mean": "はい、そうです", "note": "相手の確認に笑顔で答える基本返事"}, {"id": 34, "file": "kr_034.mp3", "catLabel": "挨拶・基本", "ko": "아니요, 괜찮습니다.", "pron": "アニヨ、ケンチャンスムニダ", "mean": "いいえ、結構です", "note": "レジ袋や案内を丁寧に断る時"}, {"id": 35, "file": "kr_035.mp3", "catLabel": "挨拶・基本", "ko": "실례합니다.", "pron": "シルレハムニダ", "mean": "失礼します", "note": "狭い通路やカウンターに声をかける時"}, {"id": 36, "file": "kr_036.mp3", "catLabel": "発音聞き分け", "ko": "불", "pron": "プル（軽く息を抜く）", "mean": "火・電気（平音）", "note": "息を強く出さず、日本語のパ/バの中間で軽く発音"}, {"id": 37, "file": "kr_037.mp3", "catLabel": "発音聞き分け", "ko": "뿔", "pron": "ップル", "mean": "ツノ（動物の角・濃音）", "note": "息を止めて喉を詰め、「ッ」と弾くように強く発音"}, {"id": 38, "file": "kr_038.mp3", "catLabel": "発音聞き分け", "ko": "풀", "pron": "プル（強い息を吐く）", "mean": "草・糊（接着用のり・激音）", "note": "ティッシュが揺れるほど強い息を「ハッ」と出して発音"}, {"id": 39, "file": "kr_039.mp3", "catLabel": "発音聞き分け", "ko": "달", "pron": "タル（軽く息を抜く）", "mean": "月（平音）", "note": "息を強く出さず、舌先を軽く弾く柔らかな「タ」"}, {"id": 40, "file": "kr_040.mp3", "catLabel": "発音聞き分け", "ko": "딸", "pron": "ッタル", "mean": "娘（濃音）", "note": "喉を詰めて力を入れて弾く「ッタ」"}, {"id": 41, "file": "kr_041.mp3", "catLabel": "発音聞き分け", "ko": "탈", "pron": "タル（強い息を吐く）", "mean": "仮面・トラブル（激音）", "note": "強い息を伴う「タ」（乗り物は 탈것 と表現）"}, {"id": 42, "file": "kr_042.mp3", "catLabel": "発音聞き分け", "ko": "자요", "pron": "チャヨ", "mean": "寝ます（平音の練習）", "note": "息を強く出さず力を抜いて発音する基本の「チャ」"}, {"id": 43, "file": "kr_043.mp3", "catLabel": "カフェ注文", "ko": "따뜻한 라떼 한 잔 주세요.", "pron": "ッタットゥタン ラッテ ハン ジャン ジュセヨ", "mean": "ホットラテを1杯ください", "note": "따뜻한＝温かい、定番ドリンク指定"}, {"id": 44, "file": "kr_044.mp3", "catLabel": "カフェ注文", "ko": "얼음 적게 넣어 주세요.", "pron": "オルム チョッケ ノオ ジュセヨ", "mean": "氷を少なめにしてください", "note": "カフェで使える定番カスタム"}, {"id": 45, "file": "kr_045.mp3", "catLabel": "カフェ注文", "ko": "디카페인 있어요?", "pron": "ディカペイン イッソヨ？", "mean": "デカフェはありますか？", "note": "カフェインレス変更を確認する表現"}, {"id": 46, "file": "kr_046.mp3", "catLabel": "カフェ注文", "ko": "와이파이 비밀번호가 뭐예요?", "pron": "ワイパイ ピミルボノガ ムォエヨ？", "mean": "Wi-Fiのパスワードは何ですか？", "note": "レシートに無い時の確認フレーズ"}, {"id": 47, "file": "kr_047.mp3", "catLabel": "カフェ注文", "ko": "시럽 빼 주세요.", "pron": "シロッ ペ ジュセヨ", "mean": "シロップを抜いてください", "note": "甘さ控えめ・無糖にしたい時の注文"}, {"id": 48, "file": "kr_048.mp3", "catLabel": "カフェ注文", "ko": "빨대 하나만 주세요.", "pron": "ッパルッテ ハナマン ジュセヨ", "mean": "ストローを1本だけください", "note": "セルフバーに見当たらない時に使う"}, {"id": 49, "file": "kr_049.mp3", "catLabel": "カフェ注文", "ko": "여기 자리 있어요?", "pron": "ヨギ チャリ イッソヨ？", "mean": "この席は空いていますか？", "note": "混雑カフェで隣の人に確認する一言"}, {"id": 50, "file": "kr_050.mp3", "catLabel": "食堂・会計", "ko": "여기요!", "pron": "ヨギヨ！", "mean": "すみません！（店員を呼ぶ）", "note": "食堂で店員さんを呼ぶ時の定番"}, {"id": 51, "file": "kr_051.mp3", "catLabel": "食堂・会計", "ko": "덜 맵게 해 주세요.", "pron": "トル メプケ ヘ ジュセヨ", "mean": "辛さ控えめにしてください", "note": "辛い料理を注文する際の安心ワード"}, {"id": 52, "file": "kr_052.mp3", "catLabel": "食堂・会計", "ko": "추천 메뉴가 뭐예요?", "pron": "チュチョン メニュガ ムォエヨ？", "mean": "おすすめメニューは何ですか？", "note": "迷った時に店員さんへ聞く一言"}, {"id": 53, "file": "kr_053.mp3", "catLabel": "食堂・会計", "ko": "한 명이에요.", "pron": "ハン ミョンイエヨ", "mean": "1名です", "note": "入店時に人数を伝える基本表現"}, {"id": 54, "file": "kr_054.mp3", "catLabel": "食堂・会計", "ko": "두 명이에요.", "pron": "トゥ ミョンイエヨ", "mean": "2名です", "note": "2人組で入店する時の必須表現"}, {"id": 55, "file": "kr_055.mp3", "catLabel": "食堂・会計", "ko": "앞접시 좀 주세요.", "pron": "アッチョプッシ チョム ジュセヨ", "mean": "取り皿をください", "note": "鍋やシェア料理を頼んだ時に便利"}, {"id": 56, "file": "kr_056.mp3", "catLabel": "買い物・コスメ", "ko": "이거 제일 인기 많아요?", "pron": "イゴ チェイル インギ マナヨ？", "mean": "これが一番人気ですか？", "note": "オリーブヤング等で売れ筋を聞く時"}, {"id": 57, "file": "kr_057.mp3", "catLabel": "買い物・コスメ", "ko": "테스트해 봐도 돼요?", "pron": "テストゥヘ ブァド ドェヨ？", "mean": "お試し（テスター）してもいいですか？", "note": "コスメ店で色味や香りを試す時"}, {"id": 58, "file": "kr_058.mp3", "catLabel": "買い物・コスメ", "ko": "봉투 필요해요.", "pron": "ポントゥ ピリョヘヨ", "mean": "袋が必要です", "note": "「袋は必要ですか？」と聞かれた時の返答（自分から頼む時は 봉투 주세요）"}, {"id": 59, "file": "kr_059.mp3", "catLabel": "買い物・コスメ", "ko": "택스프리 돼요?", "pron": "テックスプリ ドェヨ？", "mean": "免税（タックスフリー）できますか？", "note": "会計前にパスポート提示と併せて確認"}, {"id": 60, "file": "kr_060.mp3", "catLabel": "買い物・コスメ", "ko": "다른 색깔도 있어요?", "pron": "タルン セッカルド イッソヨ？", "mean": "他の色もありますか？", "note": "服・雑貨・リップの色違い確認"}, {"id": 61, "file": "kr_061.mp3", "catLabel": "買い物・コスメ", "ko": "좀 더 큰 사이즈 있어요?", "pron": "チョム ト クン サイジュ イッソヨ？", "mean": "もう少し大きいサイズはありますか？", "note": "サイズ違いを出してほしい時の表現"}, {"id": 62, "file": "kr_062.mp3", "catLabel": "移動・交通", "ko": "여기로 가 주세요.", "pron": "ヨギロ カ ジュセヨ", "mean": "ここへ行ってください", "note": "地図画面を見せながらタクシーで伝える"}, {"id": 63, "file": "kr_063.mp3", "catLabel": "移動・交通", "ko": "지하철역이 어디예요?", "pron": "チハチョリョギ オディエヨ？", "mean": "地下鉄の駅はどこですか？", "note": "道に迷った時に通行人へ聞く質問"}, {"id": 64, "file": "kr_064.mp3", "catLabel": "移動・交通", "ko": "이 버스 명동 가요?", "pron": "イ ポス ミョンドン カヨ？", "mean": "このバスは明洞に行きますか？", "note": "乗車前に運転手さんへ目的地確認"}, {"id": 65, "file": "kr_065.mp3", "catLabel": "移動・交通", "ko": "교통카드 충전해 주세요.", "pron": "キョトンカドゥ チュンジョネ ジュセヨ", "mean": "交通カードをチャージしてください", "note": "コンビニのレジでT-money充電を頼む時"}, {"id": 66, "file": "kr_066.mp3", "catLabel": "移動・交通", "ko": "여기서 얼마나 걸려요?", "pron": "ヨギソ オルマナ コルリョヨ？", "mean": "ここからどれくらいかかりますか？", "note": "所要時間を聞く定番フレーズ"}, {"id": 67, "file": "kr_067.mp3", "catLabel": "移動・交通", "ko": "걸어서 갈 수 있어요?", "pron": "コロソ カル ッス イッソヨ？", "mean": "歩いて行けますか？", "note": "徒歩圏内かどうか確かめる質問"}, {"id": 68, "file": "kr_068.mp3", "catLabel": "移動・交通", "ko": "트렁크 좀 열어 주세요.", "pron": "トゥロンク チョム ヨロ ジュセヨ", "mean": "トランクを開けてください", "note": "空港タクシーでスーツケースを積む時"}, {"id": 69, "file": "kr_069.mp3", "catLabel": "移動・交通", "ko": "출구가 어디예요?", "pron": "チュルグガ オディエヨ？", "mean": "出口はどこですか？", "note": "地下鉄構内で出口を探す時"}, {"id": 70, "file": "kr_070.mp3", "catLabel": "ホテル・滞在", "ko": "체크인 부탁합니다.", "pron": "チェクイン プタカムニダ", "mean": "チェックインをお願いします", "note": "フロント到着時の第一声"}, {"id": 71, "file": "kr_071.mp3", "catLabel": "ホテル・滞在", "ko": "짐 좀 맡아 주실 수 있어요?", "pron": "チム チョム マタ ジュシル ッス イッソヨ？", "mean": "荷物を預かっていただけますか？", "note": "チェックイン前後にフロントへ頼む時"}, {"id": 72, "file": "kr_072.mp3", "catLabel": "ホテル・滞在", "ko": "체크아웃은 몇 시예요?", "pron": "チェクアウスン ミョッシエヨ？", "mean": "チェックアウトは何時ですか？", "note": "翌朝の出発時間を確認する一言"}, {"id": 73, "file": "kr_073.mp3", "catLabel": "ホテル・滞在", "ko": "수건 좀 더 주세요.", "pron": "スゴン チョム ト ジュセヨ", "mean": "タオルをもう少しください", "note": "追加のアメニティをお願いする時"}, {"id": 74, "file": "kr_074.mp3", "catLabel": "ホテル・滞在", "ko": "방이 좀 추워요.", "pron": "パンイ チョム チュウォヨ", "mean": "部屋が少し寒いです", "note": "暖房トラブルや温度調整を伝える時"}, {"id": 75, "file": "kr_075.mp3", "catLabel": "ホテル・滞在", "ko": "와이파이가 안 돼요.", "pron": "ワイパイガ アン ドェヨ", "mean": "Wi-Fiがつながりません", "note": "ネット不調をフロントに伝える一言"}, {"id": 76, "file": "kr_076.mp3", "catLabel": "ホテル・滞在", "ko": "택시 좀 불러 주실 수 있어요?", "pron": "テクシ チョム プルロ ジュシル ッス イッソヨ？", "mean": "タクシーを呼んでいただけますか？", "note": "朝早い空港移動などを頼む時"}, {"id": 77, "file": "kr_077.mp3", "catLabel": "ホテル・滞在", "ko": "어댑터 빌릴 수 있어요?", "pron": "オデプト ピルリル ッス イッソヨ？", "mean": "変換プラグを借りられますか？", "note": "SE/Cタイプ変換器を忘れた時の相談"}, {"id": 78, "file": "kr_078.mp3", "catLabel": "ホテル・滞在", "ko": "청소는 안 해 주셔도 돼요.", "pron": "チョンソヌン アネ ジュショド ドェヨ", "mean": "清掃はしなくて大丈夫です", "note": "連泊中に掃除不要と伝える時"}, {"id": 79, "file": "kr_079.mp3", "catLabel": "推し活・ほめ言葉", "ko": "정말 예뻐요!", "pron": "チョンマル イェッポヨ！", "mean": "本当にかわいいです！・きれいです！", "note": "雑貨・服・景色・推しの衣装にも使える"}, {"id": 80, "file": "kr_080.mp3", "catLabel": "推し活・ほめ言葉", "ko": "너무 멋있어요!", "pron": "ノム モシッソヨ！", "mean": "すごくかっこいいです！", "note": "ステージ・ビジュアルを褒める定番"}, {"id": 81, "file": "kr_081.mp3", "catLabel": "推し活・ほめ言葉", "ko": "최고예요!", "pron": "チェゴエヨ！", "mean": "最高です！", "note": "ライブ・料理・体験への最大級の賛辞"}, {"id": 82, "file": "kr_082.mp3", "catLabel": "推し活・ほめ言葉", "ko": "응원하고 있어요!", "pron": "ウンウォナゴ イッソヨ！", "mean": "応援しています！", "note": "ファンレターやヨントンで使える定番"}, {"id": 83, "file": "kr_083.mp3", "catLabel": "推し活・ほめ言葉", "ko": "일본에서 왔어요.", "pron": "イルボネソ ワッソヨ", "mean": "日本から来ました", "note": "自己紹介やイベント会場での一言"}, {"id": 84, "file": "kr_084.mp3", "catLabel": "推し活・ほめ言葉", "ko": "오늘 정말 행복해요.", "pron": "オヌル チョンマル ヘンボケヨ", "mean": "今日は本当に幸せです", "note": "推し活や旅行の感想を素直に伝える時"}, {"id": 85, "file": "kr_085.mp3", "catLabel": "推し活・ほめ言葉", "ko": "항상 건강하세요.", "pron": "ハンサン コンガンハセヨ", "mean": "いつもお元気でいてください", "note": "別れ際やメッセージの締めにぴったり"}, {"id": 86, "file": "kr_086.mp3", "catLabel": "推し活・ほめ言葉", "ko": "또 올게요!", "pron": "ット オルケヨ！", "mean": "また来ます！", "note": "気に入ったお店やイベント会場での挨拶"}, {"id": 87, "file": "kr_087.mp3", "catLabel": "日常リアクション", "ko": "진짜요?", "pron": "チンチャヨ？", "mean": "本当ですか？", "note": "会話で驚きや共感を示す相づち"}, {"id": 88, "file": "kr_088.mp3", "catLabel": "日常リアクション", "ko": "대박이에요!", "pron": "テバギエヨ！", "mean": "すごいですね！", "note": "嬉しい驚きを伝える定番リアクション"}, {"id": 89, "file": "kr_089.mp3", "catLabel": "日常リアクション", "ko": "좋아요!", "pron": "チョアヨ！", "mean": "いいですね！・好きです！", "note": "提案に賛成する時の明るい返事"}, {"id": 90, "file": "kr_090.mp3", "catLabel": "日常リアクション", "ko": "알겠어요.", "pron": "アルゲッソヨ", "mean": "わかりました", "note": "案内を理解した時の自然な返答"}, {"id": 91, "file": "kr_091.mp3", "catLabel": "日常リアクション", "ko": "잘 모르겠어요.", "pron": "チャル モルゲッソヨ", "mean": "よくわかりません", "note": "質問されて分からない時の丁寧な表現"}, {"id": 92, "file": "kr_092.mp3", "catLabel": "日常リアクション", "ko": "잠깐만 기다려 주세요.", "pron": "チャムッカンマン キダリョ ジュセヨ", "mean": "少しだけ待ってください", "note": "カードやアプリを開く間のつなぎ言葉"}, {"id": 93, "file": "kr_093.mp3", "catLabel": "日常リアクション", "ko": "조금만 주세요.", "pron": "チョグムマン ジュセヨ", "mean": "少しだけください", "note": "量を加減してほしい時に便利"}, {"id": 94, "file": "kr_094.mp3", "catLabel": "日常リアクション", "ko": "배불러요.", "pron": "ペブルロヨ", "mean": "おなかいっぱいです", "note": "食事を終えて満足した時の一言"}, {"id": 95, "file": "kr_095.mp3", "catLabel": "困った時・聞き返し", "ko": "여기에 써 주세요.", "pron": "ヨギエ ッソ ジュセヨ", "mean": "ここに書いてください", "note": "メモや翻訳アプリに入力してほしい時"}, {"id": 96, "file": "kr_096.mp3", "catLabel": "困った時・聞き返し", "ko": "이거 무슨 뜻이에요?", "pron": "イゴ ムスン ットゥシエヨ？", "mean": "これはどういう意味ですか？", "note": "看板やメニューの意味を聞く時"}, {"id": 97, "file": "kr_097.mp3", "catLabel": "困った時・聞き返し", "ko": "사진 찍어도 돼요?", "pron": "サジン チゴド ドェヨ？", "mean": "写真を撮ってもいいですか？", "note": "店内や展示物を撮影する前の確認"}, {"id": 98, "file": "kr_098.mp3", "catLabel": "困った時・聞き返し", "ko": "여권이 필요해요?", "pron": "ヨックォニ ピリョヘヨ？", "mean": "パスポートは必要ですか？", "note": "免税・SIM受取・両替での確認"}, {"id": 99, "file": "kr_099.mp3", "catLabel": "困った時・聞き返し", "ko": "길을 잃었어요.", "pron": "キルル イロッソヨ", "mean": "道に迷いました", "note": "駅や観光案内所で助けを求める時"}, {"id": 100, "file": "kr_100.mp3", "catLabel": "困った時・聞き返し", "ko": "도와주세요.", "pron": "トワジュセヨ", "mean": "助けてください・手伝ってください", "note": "困った時にまず伝える基本のSOS"}];
+    const FAV_KEY = "kr_phrasebook_favs_v1";
+
+    let activeCategory = "すべて";
+    let onlyFavs = false;
+    let playbackRate = 1.0;
+    let currentAudio = null;
+    let playingId = null;
+    let modalItem = null;
+
+    function loadFavs() {
+      try {
+        return new Set(JSON.parse(localStorage.getItem(FAV_KEY) || "[]"));
+      } catch (_) {
+        return new Set();
+      }
+    }
+    function saveFavs(set) {
+      try {
+        localStorage.setItem(FAV_KEY, JSON.stringify(Array.from(set)));
+      } catch (_) {}
+    }
+    const favs = loadFavs();
+
+    function stopCurrentAudio() {
+      if (currentAudio) {
+        currentAudio.pause();
+        currentAudio.currentTime = 0;
+        currentAudio = null;
+      }
+      playingId = null;
+      document.querySelectorAll(".p-card.playing").forEach(el => el.classList.remove("playing"));
+      document.querySelectorAll(".btn-play").forEach(btn => { btn.textContent = "▶ 再生"; });
+    }
+
+    function playPhrase(item) {
+      const same = playingId === item.id;
+      stopCurrentAudio();
+      if (same) return;
+
+      const audio = new Audio("audio/" + item.file);
+      audio.playbackRate = playbackRate;
+      currentAudio = audio;
+      playingId = item.id;
+
+      const card = document.querySelector(`.p-card[data-id="${item.id}"]`);
+      if (card) {
+        card.classList.add("playing");
+        const btn = card.querySelector(".btn-play");
+        if (btn) btn.textContent = "■ 停止";
+      }
+      audio.onended = stopCurrentAudio;
+      audio.onerror = stopCurrentAudio;
+      audio.play().catch(() => stopCurrentAudio());
+    }
+
+    function renderCategories() {
+      const cats = ["すべて", ...Array.from(new Set(PHRASES.map(p => p.catLabel)))];
+      const bar = document.getElementById("catBar");
+      bar.innerHTML = "";
+      cats.forEach(c => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "cat-chip" + (c === activeCategory ? " active" : "");
+        b.textContent = c;
+        b.onclick = () => {
+          activeCategory = c;
+          renderCategories();
+          renderList();
+        };
+        bar.appendChild(b);
+      });
+    }
+
+    function updateFavBtn() {
+      const btn = document.getElementById("favFilterBtn");
+      btn.textContent = "★ " + favs.size;
+      btn.classList.toggle("active", onlyFavs);
+    }
+
+    function renderList() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const filtered = PHRASES.filter(item => {
+        if (onlyFavs && !favs.has(item.id)) return false;
+        if (activeCategory !== "すべて" && item.catLabel !== activeCategory) return false;
+        if (!q) return true;
+        return (
+          item.ko.toLowerCase().includes(q) ||
+          item.pron.toLowerCase().includes(q) ||
+          item.mean.toLowerCase().includes(q) ||
+          item.note.toLowerCase().includes(q)
+        );
+      });
+
+      document.getElementById("countText").textContent = `表示中: ${filtered.length} / ${PHRASES.length}フレーズ`;
+      const container = document.getElementById("phraseList");
+      container.innerHTML = "";
+
+      if (filtered.length === 0) {
+        const empty = document.createElement("div");
+        empty.className = "empty-msg";
+        empty.textContent = "条件に一致するフレーズがありません。検索や★フィルタを解除してみてください。";
+        container.appendChild(empty);
+        return;
+      }
+
+      filtered.forEach(item => {
+        const card = document.createElement("article");
+        card.className = "p-card" + (playingId === item.id ? " playing" : "");
+        card.dataset.id = item.id;
+
+        const isFav = favs.has(item.id);
+        card.innerHTML = `
+          <div>
+            <div class="p-top">
+              <span class="p-cat">${item.catLabel}</span>
+              <span class="p-num">#${String(item.id).padStart(3, "0")}</span>
+            </div>
+            <div class="p-ko" style="margin-top:8px;"></div>
+            <div class="p-pron" style="margin-top:6px;"></div>
+            <div class="p-mean" style="margin-top:4px;"></div>
+            <div class="p-note" style="margin-top:4px;"></div>
+          </div>
+          <div class="p-actions">
+            <button type="button" class="btn-play">${playingId === item.id ? "■ 停止" : "▶ 再生"}</button>
+            <button type="button" class="btn-show">📱 見せる</button>
+            <button type="button" class="btn-fav ${isFav ? "active" : ""}" aria-label="お気に入り">${isFav ? "★" : "☆"}</button>
+          </div>
+        `;
+        card.querySelector(".p-ko").textContent = item.ko;
+        card.querySelector(".p-pron").textContent = item.pron;
+        card.querySelector(".p-mean").textContent = item.mean;
+        card.querySelector(".p-note").textContent = item.note;
+
+        card.querySelector(".btn-play").onclick = () => playPhrase(item);
+        card.querySelector(".btn-show").onclick = () => openModal(item);
+        card.querySelector(".btn-fav").onclick = () => {
+          if (favs.has(item.id)) favs.delete(item.id);
+          else favs.add(item.id);
+          saveFavs(favs);
+          updateFavBtn();
+          renderList();
+        };
+        container.appendChild(card);
+      });
+    }
+
+    function openModal(item) {
+      modalItem = item;
+      document.getElementById("modalKo").textContent = item.ko;
+      document.getElementById("modalPron").textContent = item.pron;
+      document.getElementById("modalMean").textContent = item.mean;
+      document.getElementById("showModal").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("showModal").classList.remove("open");
+    }
+
+    function renderAffiliateHub() {
+      const cfg = window.KR_TUTOR_CONFIG;
+      if (!cfg) return;
+      if (cfg.brandTitle) document.getElementById("brandTitle").textContent = cfg.brandTitle;
+      if (cfg.ttsNote) document.getElementById("footerTts").textContent = cfg.ttsNote;
+      if (cfg.disclosureNote) document.getElementById("footerPr").textContent = cfg.disclosureNote;
+
+      const isDemo = new URLSearchParams(window.location.search).has("demo_aff");
+      const hub = document.getElementById("affHub");
+      let anyVisible = false;
+
+      const frag = document.createDocumentFragment();
+      const head = document.createElement("div");
+      head.className = "aff-head";
+      head.innerHTML = `<span class="pr-tag">PR・広告</span><h2>次に進むおすすめステップ</h2>`;
+      frag.appendChild(head);
+
+      (cfg.tracks || []).forEach(track => {
+        const validItems = (track.items || []).filter(it => (it.url && it.url.trim()) || isDemo);
+        if (validItems.length === 0) return;
+        anyVisible = true;
+
+        const sec = document.createElement("div");
+        sec.className = "aff-track";
+        const h3 = document.createElement("h3");
+        h3.className = "aff-track-title";
+        h3.textContent = `${track.badge}｜${track.title}`;
+        sec.appendChild(h3);
+
+        const grid = document.createElement("div");
+        grid.className = "aff-grid";
+        validItems.forEach(it => {
+          const card = document.createElement("div");
+          card.className = "aff-card";
+          const hasUrl = Boolean(it.url && it.url.trim());
+          card.innerHTML = `
+            <div>
+              <span class="aff-card-tag"></span>
+              <h3 style="margin-top:6px;"></h3>
+              <p style="margin-top:6px;"></p>
+            </div>
+          `;
+          card.querySelector(".aff-card-tag").textContent = it.tag;
+          card.querySelector("h3").textContent = it.name;
+          card.querySelector("p").textContent = it.desc;
+
+          const cta = document.createElement("a");
+          if (hasUrl) {
+            cta.className = "aff-cta";
+            cta.href = it.url;
+            cta.target = "_blank";
+            cta.rel = "noopener noreferrer sponsored";
+            cta.textContent = it.cta;
+          } else {
+            cta.className = "aff-cta preview";
+            cta.href = "javascript:void(0)";
+            cta.textContent = `${it.cta}（ASP承認後にリンク設定）`;
+          }
+          card.appendChild(cta);
+          grid.appendChild(card);
+        });
+        sec.appendChild(grid);
+        frag.appendChild(sec);
+      });
+
+      const sub = cfg.subProduct;
+      if (sub && ((sub.enabled && sub.url && sub.url.trim()) || isDemo)) {
+        anyVisible = true;
+        const box = document.createElement("div");
+        box.className = "sub-box";
+        const hasUrl = Boolean(sub.url && sub.url.trim());
+        box.innerHTML = `
+          <span class="pr-tag" style="background:#92400E;">${sub.tag}</span>
+          <h3></h3>
+          <p></p>
+        `;
+        box.querySelector("h3").textContent = sub.name;
+        box.querySelector("p").textContent = sub.desc;
+        const link = document.createElement("a");
+        if (hasUrl) {
+          link.className = "aff-cta";
+          link.href = sub.url;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = sub.cta;
+        } else {
+          link.className = "aff-cta preview";
+          link.href = "javascript:void(0)";
+          link.textContent = `${sub.cta}（公開URL設定後に有効化）`;
+        }
+        box.appendChild(link);
+        frag.appendChild(box);
+      }
+
+      if (anyVisible) {
+        hub.innerHTML = "";
+        hub.appendChild(frag);
+        hub.style.display = "block";
+      }
+    }
+
+    document.getElementById("searchInput").addEventListener("input", renderList);
+    document.getElementById("speedBtn").addEventListener("click", () => {
+      playbackRate = playbackRate === 1.0 ? 0.8 : 1.0;
+      const btn = document.getElementById("speedBtn");
+      btn.textContent = playbackRate === 1.0 ? "1.0x 標準" : "0.8x ゆっくり";
+      btn.classList.toggle("active", playbackRate !== 1.0);
+      if (currentAudio) currentAudio.playbackRate = playbackRate;
+    });
+    document.getElementById("favFilterBtn").addEventListener("click", () => {
+      onlyFavs = !onlyFavs;
+      updateFavBtn();
+      renderList();
+    });
+    document.getElementById("modalPlayBtn").addEventListener("click", () => {
+      if (modalItem) playPhrase(modalItem);
+    });
+    document.getElementById("modalCloseBtn").addEventListener("click", closeModal);
+    document.getElementById("showModal").addEventListener("click", (e) => {
+      if (e.target.id === "showModal") closeModal();
+    });
+
+    renderCategories();
+    updateFavBtn();
+    renderList();
+    renderAffiliateHub();
+  </script>
+</body>
+</html>
